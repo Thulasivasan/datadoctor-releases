@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": "DataDoctor",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "channel": "stable",
-  "url": "https://github.com/Thulasivasan/datadoctor-releases/releases/download/v0.0.2/DataDoctor-Setup-0.0.2.exe",
-  "sha256": "57349e100b116f9db6e81c12728c29f43674451757e0dbd86fe2587f15457567",
-  "size": 27443547,
+  "url": "https://github.com/Thulasivasan/datadoctor-releases/releases/download/v0.0.3/DataDoctor-Setup-0.0.3.exe",
+  "sha256": "0bc55bfa53fa5affe4ea29c542356c2b4e9fdf21211481444dce117af1d9717c",
+  "size": 27438387,
   "min_supported_version": "0.0.1",
-  "published_at": "2026-12-07T12:34:32Z",
-  "notes": "### Added\n- In-app updater: Help > Check for updates, automatic check on launch, release notes, download with progress, SHA256 verification, silent install and relaunch. A failed update keeps the current version.\n- Settings dialog (File > Settings): check on launch, Stable/Beta channel, privacy mode that blocks all network access.\n- Settings saved in `%APPDATA%\\DataDoctor\\settings.json` with a schema version.\n\n### Changed\n- CI actions updated to current versions (Node 20 deprecation).\n"
+  "published_at": "2026-12-07T13:01:28Z",
+  "notes": "### Changed\n- Help > About shows the release date. (First release delivered through the in-app updater.)\n\n### Fixed\n- Background tasks (update check, download) are kept alive until their result reaches the window, preventing a rare startup crash.\n- Settings file is read correctly even if it was saved with a UTF-8 BOM.\n\n### Added\n- App log at `%LOCALAPPDATA%\\DataDoctor\\Logs\\datadoctor.log` (events and errors only, never data), including native crash traces.\n- CI launches the built app 3 times and prints the app log on failure.\n"
 }
