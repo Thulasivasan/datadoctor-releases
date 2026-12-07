@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "app": "DataDoctor",
+  "version": "0.0.1",
+  "channel": "stable",
+  "url": "https://github.com/Thulasivasan/datadoctor-releases/releases/download/v0.0.1/DataDoctor-Setup-0.0.1.exe",
+  "sha256": "5ac9f5e1704991540a362cb914f33859c4a0ed4ca961bc62bad7442767cc0cc2",
+  "size": 26989994,
+  "min_supported_version": "0.0.1",
+  "published_at": "2026-12-07T11:39:18Z",
+  "notes": "### Added\n- Project scaffold: uv/pyproject, `src/datadoctor` layout, hello-world window showing the version.\n- CLI: `--version`, `--paths`, `--dev`.\n- Tests: smoke tests and an architecture test that keeps the core engine free of UI imports.\n- CI: ruff, mypy and pytest on every pull request.\n- Build: PyInstaller one-folder spec and `build.yml`, which builds, smoke-tests and uploads a portable .exe for every pull request.\n- Installer: per-user Inno Setup installer (no admin rights), built and install-tested in CI.\n- Release workflow: tag `vX.Y.Z` publishes installer, portable zip, `latest.json` and checksums to the public releases repo.\n- Docs: master brief, CLAUDE.md with decisions log, README.\n"
+}
